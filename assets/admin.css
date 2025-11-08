@@ -1,0 +1,3 @@
+.dojo-checkin { max-width: 420px; }
+.dojo-checkin label { display:block; font-weight:600; margin-top:8px; }
+.dojo-checkin select, .dojo-checkin input { width:100%; }
